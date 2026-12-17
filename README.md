@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="./assets/hyderabad.svg" width="100%" alt="A developer at work above Hyderabad, with Charminar lit up at dusk">
+  <img src="./assets/hyderabad.svg" width="100%" alt="Prem Raj Vulli · AI, Cloud and Platform Engineering · Hyderabad, India">
 </p>
 
 <h1 align="center">Hi, I’m Prem Raj Vulli 👋</h1>
-<h3 align="center">AI Platform Engineering · MLOps &amp; LLMOps · DevSecOps</h3>
 <p align="center">Associate Manager, Data Science at Sutherland · Hyderabad, India</p>
 
 <p align="center">
@@ -12,29 +11,28 @@
   <a href="https://github.com/stars/premrajvulli/lists/ai-platform-engineering"><img src="./assets/reading.svg" height="27" alt="My AI platform reading list"></a>
 </p>
 
-**I help teams take AI models from a notebook to a service they can deploy, monitor and recover.** I’ve spent 8+ years in IT, starting with Linux and CI/CD and moving into cloud infrastructure and AI engineering. Today I work with data scientists, software engineers and security teams on GCP and AWS.
+I build AI services and the infrastructure that runs them. In **8+ years** I’ve gone from automating Linux releases to deploying language models on NVIDIA GPUs. I work with data scientists, developers and security teams on GCP and AWS.
 
-One question I like to ask during a design review is *“What if the API is healthy but the answers are getting worse?”* For a retrieval-augmented generation (RAG) service, I’d check the last Airflow data load, inspect what pgvector retrieved and compare the answer with its sources before changing the prompt.
+## Engineering highlights
 
-## What I work on
+- 🔎 **Search and generative AI** — I build retrieval-augmented generation (RAG) workflows with Python, FastAPI, LangChain and pgvector. I check which passages the search returned, whether they support the answer and how long the response took.
+- 🧠 **MLOps and LLMOps** — I serve Qwen and Mistral, troubleshoot CUDA memory issues and build Airflow pipelines for validation and inference. I’ve used Evidently to investigate drift in a prototype.
+- ☁️ **Cloud and Kubernetes** — I’ve moved microservices from bare-metal Linux to Kubernetes and migrated EC2 workloads to AWS Graviton. I manage GKE workloads and track capacity and cloud costs.
+- 🛡️ **DevSecOps** — I’ve automated dependency checks with Jenkins and Black Duck, tested APIs with 42Crunch and OWASP ZAP, and worked with developers to resolve findings.
 
-- **AI and search** — I deploy NLP and embedding models, serve Qwen and Mistral on NVIDIA GPUs and build semantic search with Python, FastAPI and PostgreSQL.
-- **MLOps and LLMOps** — I automate inference pipelines and monitor model performance. In prototypes, I use Evidently to investigate drift and LangGraph to explore which incident response steps need human approval.
-- **Cloud and DevSecOps** — I manage Kubernetes workloads, automate infrastructure with Terraform and add security checks to CI/CD. I also troubleshoot production incidents, plan capacity and review cloud costs.
+<details>
+<summary><strong>My experience across five companies</strong></summary>
 
-## Projects you can run
+| Period | Role | Focus |
+| --- | --- | --- |
+| Jan 2025 – Present | **Associate Manager, Data Science** · Sutherland | Retrieval, model serving and AI platform operations |
+| Aug 2023 – Jan 2025 | **Technical Lead** · Sutherland | DevSecOps, cloud security and reusable delivery pipelines |
+| Apr 2022 – Feb 2024 | **Senior Technical Consultant** · Infosys (part-time) | API security and vulnerability management |
+| Apr 2022 – Jul 2023 | **Senior Software Engineer** · Collabera Digital | Kubernetes migration and AWS Graviton |
+| Oct 2019 – Apr 2022 | **Junior Software Engineer** · IKS | Terraform, Ansible and container delivery |
+| Aug 2018 – Sep 2019 | **Software Associate** · Wipro | Jenkins, Linux and Java releases |
 
-**🛠️ [HealOps](https://github.com/premrajvulli/healops) · When should an AI agent ask for help?**
-
-In my agentic AI prototype, I used LangGraph for orchestration and pgvector for incident memory. This [local simulation](https://github.com/premrajvulli/healops/blob/main/WALKTHROUGH.md) uses runbooks so you can approve or reject a retry and inspect the recovery checks without a GPU.
-
-**📈 [MLOps on Linux](https://github.com/premrajvulli/mlops) · Is better recall worth more reviews?**
-
-On 600 synthetic releases, the classifier caught **14 more risky deployments** than the baseline and flagged **44 more safe ones**. [Compare the results](https://github.com/premrajvulli/mlops/blob/main/RESULTS.md) or [run the MLflow lab](https://github.com/premrajvulli/mlops/blob/main/LINUX.md) and roll back a FastAPI release.
-
-**🐍 [DevSecOps automation](https://github.com/premrajvulli/devsecops-python-automation-scripts) · Will the next rollout fit?**
-
-Start with the [PostgreSQL connection check](https://github.com/premrajvulli/devsecops-python-automation-scripts/blob/main/checks/db_connections.py). One extra pod can take demand from 75 to 95 connections when only 90 are available.
+</details>
 
 ## Tools I work with
 
@@ -46,7 +44,7 @@ Start with the [PostgreSQL connection check](https://github.com/premrajvulli/dev
 </p>
 
 <details>
-<summary>Explore Models, RAG, agents and data pipelines</summary>
+<summary>Explore models, RAG, agents and data pipelines</summary>
 
 | Area | Tools and techniques |
 | --- | --- |
@@ -87,7 +85,7 @@ Start with the [PostgreSQL connection check](https://github.com/premrajvulli/dev
 </p>
 
 <details>
-<summary>Explore Delivery pipelines, security and monitoring</summary>
+<summary>Explore delivery pipelines, security and monitoring</summary>
 
 | Area | Tools and techniques |
 | --- | --- |
@@ -99,6 +97,21 @@ Start with the [PostgreSQL connection check](https://github.com/premrajvulli/dev
 | Operations | Root cause analysis, recovery checks, performance troubleshooting, capacity planning and cost analysis |
 
 </details>
+
+## Side projects
+
+**🛠️ [HealOps](https://github.com/premrajvulli/healops) · When should an AI agent ask for help?**
+
+In the HealOps prototype, I used LangGraph for orchestration and pgvector for incident memory. This [local simulation](https://github.com/premrajvulli/healops/blob/main/WALKTHROUGH.md) uses runbooks so you can approve or reject a retry and inspect the recovery checks without a GPU.
+
+**📈 [MLOps on Linux](https://github.com/premrajvulli/mlops) · Is better recall worth more reviews?**
+
+On 600 synthetic releases, the classifier caught **14 more risky deployments** than the baseline and flagged **44 more safe ones**. [Compare the results](https://github.com/premrajvulli/mlops/blob/main/RESULTS.md) or [run the MLflow lab](https://github.com/premrajvulli/mlops/blob/main/LINUX.md) and roll back a FastAPI release.
+
+**🐍 [DevSecOps automation](https://github.com/premrajvulli/devsecops-python-automation-scripts) · Will the next rollout fit?**
+
+Start with the [PostgreSQL connection check](https://github.com/premrajvulli/devsecops-python-automation-scripts/blob/main/checks/db_connections.py). One extra pod can take demand from 75 to 95 connections when only 90 are available.
+
 
 ---
 
