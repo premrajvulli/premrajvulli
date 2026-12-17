@@ -11,9 +11,13 @@
   <a href="https://github.com/stars/premrajvulli/lists/ai-platform-engineering"><img src="./assets/reading.svg" height="27" alt="My AI platform reading list"></a>
 </p>
 
-I build AI services and the infrastructure that runs them. In **8+ years** I’ve gone from automating Linux releases to deploying language models on NVIDIA GPUs. I work with data scientists, developers and security teams on GCP and AWS.
+I design AI and cloud platforms and lead delivery across engineering, data science and security teams. My **8+ years** in IT span release automation, Kubernetes and GPU inference.
+
+📬 [vullipremraj@gmail.com](mailto:vullipremraj@gmail.com)
 
 ## Engineering highlights
+
+- 🧩 **Solution architecture** — At FlowX Academy, I worked on solution architecture for invoice processing and freight operations, connecting AI extraction, human approvals and API integrations.
 
 - 🔎 **Search and generative AI** — I build retrieval-augmented generation (RAG) workflows with Python, FastAPI, LangChain and pgvector. I check which passages the search returned, whether they support the answer and how long the response took.
 - 🧠 **MLOps and LLMOps** — I serve Qwen and Mistral, troubleshoot CUDA memory issues and build Airflow pipelines for validation and inference. I’ve used Evidently to investigate drift in a prototype.
@@ -121,4 +125,8 @@ Start with the [PostgreSQL connection check](https://github.com/premrajvulli/dev
   <a href="https://github.com/premrajvulli/low-level-design"><strong>15 design exercises</strong></a>
 </p>
 
-<p align="center">Building an AI platform or improving how your team ships models? <a href="https://www.linkedin.com/in/vullipremraj/"><strong>Let’s talk on LinkedIn.</strong></a></p>
+## Get in touch
+
+I’m interested in **Solution Architect**, **Engineering Manager** and **Platform Engineering Lead** roles focused on enterprise AI and cloud platforms.
+
+✉️ [vullipremraj@gmail.com](mailto:vullipremraj@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vullipremraj/)
