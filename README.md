@@ -38,26 +38,15 @@ Start with the [PostgreSQL connection check](https://github.com/premrajvulli/dev
 
 ## Tools I work with
 
-<h4 align="center">Cloud, containers and infrastructure</h4>
-<p align="center">
-  <img src="./assets/cloud.svg" width="296" alt="Google Cloud, AWS, Kubernetes">
-  <img src="./assets/infra.svg" width="296" alt="Docker, Terraform, Linux">
-</p>
+### AI, MLOps and data engineering
 
-<h4 align="center">Python, data and machine learning</h4>
-<p align="center">
+<p>
   <img src="./assets/data.svg" width="296" alt="Python, FastAPI, Apache Airflow">
   <img src="./assets/models.svg" width="296" alt="PostgreSQL, MLflow, Hugging Face">
 </p>
 
-<h4 align="center">Delivery, security and observability</h4>
-<p align="center">
-  <img src="./assets/delivery.svg" width="296" alt="Jenkins, GitLab CI, Argo CD">
-  <img src="./assets/security.svg" width="296" alt="Vault, Prometheus, Grafana">
-</p>
-
 <details>
-<summary><strong>AI, model evaluation and data engineering</strong></summary>
+<summary>Explore Models, RAG, agents and data pipelines</summary>
 
 | Area | Tools and techniques |
 | --- | --- |
@@ -71,24 +60,38 @@ Start with the [PostgreSQL connection check](https://github.com/premrajvulli/dev
 
 </details>
 
+### Cloud, Kubernetes and infrastructure
+
+<p>
+  <img src="./assets/cloud.svg" width="296" alt="Google Cloud, AWS, Kubernetes">
+  <img src="./assets/infra.svg" width="296" alt="Docker, Terraform, Linux">
+</p>
+
 <details>
-<summary><strong>Cloud, Kubernetes and delivery automation</strong></summary>
+<summary>Explore GCP, AWS, Kubernetes and automation</summary>
 
 | Area | Tools and techniques |
 | --- | --- |
 | Google Cloud | GKE, Compute Engine, GPU instances, Cloud SQL, Cloud Storage, Cloud Monitoring, Cloud Logging and Cloud Billing |
 | AWS | EC2, EKS, ECR, S3, RDS, VPC, ELB, Auto Scaling, Lambda, SNS, SQS and Step Functions |
 | Containers | Docker, Kubernetes, Helm, Ingress, RBAC, KEDA and cluster autoscaling |
-| CI/CD and GitOps | Git, GitHub Actions, GitLab CI/CD, Bitbucket, Jenkins, Groovy and Argo CD |
 | Infrastructure | Terraform, Ansible, AWX, Bash, Linux administration, RHEL, Ubuntu, CentOS and Unix |
 
 </details>
 
+### CI/CD, DevSecOps and observability
+
+<p>
+  <img src="./assets/delivery.svg" width="296" alt="Jenkins, GitLab CI, Argo CD">
+  <img src="./assets/security.svg" width="296" alt="Vault, Prometheus, Grafana">
+</p>
+
 <details>
-<summary><strong>Security, observability and incident response</strong></summary>
+<summary>Explore Delivery pipelines, security and monitoring</summary>
 
 | Area | Tools and techniques |
 | --- | --- |
+| CI/CD and GitOps | Git, GitHub Actions, GitLab CI/CD, Bitbucket, Jenkins, Groovy and Argo CD |
 | Cloud security | IAM, SSO, JWT, HashiCorp Vault, TLS, Linux hardening, AWS CloudTrail, GuardDuty and WAF |
 | Application security | SAST, DAST, SCA, VAPT, SonarQube, OWASP ZAP, Black Duck, Fortify and 42Crunch |
 | Container and artifact security | Trivy, Sysdig and JFrog Xray |
